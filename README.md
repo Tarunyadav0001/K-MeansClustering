@@ -61,10 +61,9 @@ This project implements K-Means clustering on a set of 2D points and stores each
 
 ```bash
 # Example for C++
-g++ main.cpp -o kmeans_rbt
+gcc K_MeansClustering -o kmeans_rbt
 ./kmeans_rbt
 ```
-*(Modify commands if using a different language)*
 
 ---
 
